@@ -53,7 +53,7 @@ Here are the *COCO* results for SNIPER trained using this repository. The models
 You can download the OpenImages pre-trained model by running ```bash scripts/download_pretrained_models.sh```. The SNIPER detectors trained on both COCO (*ResNet-101* and *MobileNetV2*) and PASCAL VOC datasets and the AutoFocus model trained on the COCO dataset (*ResNet-101*) can be downloaded by running ```bash scripts/download_sniper_autofocus_detectors.sh```. 
 
 ### License
-SNIPER is released under Apache license. See LICENSE for details.
+SNIPER is licensed under [MITNC-1.0](LICENSE) unless a file states otherwise. Third-party materials retain their [original licenses](THIRD_PARTY_LICENSES.txt).
 
 ### Citing
 ```
